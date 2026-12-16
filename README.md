@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Bella 💗
 
-<!--
-**bellamonteiro13/bellamonteiro13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lawyer turned tech student in Dublin. I am a qualified lawyer in Brazil (OAB) and I completed a Higher Diploma in Science in Computing at CCT College Dublin in 2026.
 
-Here are some ideas to get you started:
+I'm interested in where law meets technology: data protection (GDPR), security and the responsible use of AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[Bubblegum Princess](https://github.com/bellamonteiro13/bubblegum-princess-shop)**: thrift e-commerce site for 90s/2000s fashion (Node.js, Express, MySQL, Docker)
+- **[Hotel Staff System](https://github.com/bellamonteiro13/CA2_Hotel_System)**: Java console app with sorting and searching
+- **[Food Storage](https://github.com/bellamonteiro13/CA1-Food-Storage)**: Java project for Algorithms & Constructs
+
+## Tools
+
+Java · JavaScript · Node.js · Express · SQL / MySQL · Docker · Git · Windows Server / Active Directory
+
+## Languages
+
+Portuguese (native) · English (C1) · Spanish (intermediate)
+
+📫 [LinkedIn](https://www.linkedin.com/in/bella-monteiro/)
